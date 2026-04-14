@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<title>Form Biodata Diri</title>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="box">
+        <h2><b>Biodata Diri</b></h2>
+
+        <form onsubmit="return submitForm()">
+            <table>
+                <tr>
+                    <td>Nama Depan</td>
+                    <td>:</td>
+                    <td><input type="text" placeholder="Nama Depan"></td>
+                </tr>
+
+                <tr>
+                    <td>Nama Belakang</td>
+                    <td>:</td>
+                    <td><input type="text" placeholder="Nama Belakang"></td>
+                </tr>
+
+                <tr>
+                    <td>Hobi</td>
+                    <td>:</td>
+                    <td>
+                        <select>
+                            <option>Pilih Hobi</option>
+                            <option>Memancing</option>
+                            <option>Olahraga</option>
+                            <option>Gaming</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Jenis Kelamin</td>
+                    <td>:</td>
+                    <td>
+                        <select>
+                            <option>Pilih Jenis Kelamin</option>
+                            <option>Laki-laki</option>
+                            <option>Perempuan</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Email</td>
+                    <td>:</td>
+                    <td><input type="email" placeholder="Email"></td>
+                </tr>
+
+                <tr>
+                    <td>Alamat</td>
+                    <td>:</td>
+                    <td><textarea></textarea></td>
+                </tr>
+
+                <tr>
+                    <td>Nomor Handphone</td>
+                    <td>:</td>
+                    <td><input type="text" placeholder="Nomor Handphone"></td>
+                </tr>
+
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td><input type="submit" value="Submit"></td>
+                </tr>
+
+            </table>
+        </form>
+
+    </div>
+</div>
+
+<style>
+body {
+    font-family: Times New Roman;
+    background-color: #ffffff;
+}
+
+.container {
+    width: 500px;
+    margin: 50px auto;
+}
+
+.box {
+    border: 1px solid black;
+    padding: 15px;
+}
+
+h2 {
+    margin-top: -25px;
+    background: white;
+    display: inline-block;
+    padding: 0 10px;
+}
+
+table {
+    width: 100%;
+}
+
+td {
+    padding: 5px;
+}
+
+input, select, textarea {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 60px;
+}
+</style>
+
+<script>
+function submitForm() {
+    alert("Biodata berhasil diinput!");
+    return false;
+}
+</script>
+
+</body>
+</html>
